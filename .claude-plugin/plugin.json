@@ -1,0 +1,6 @@
+{
+  "name": "msg-usage",
+  "version": "0.1.0",
+  "description": "Per-message token usage under each assistant reply and a session/plan usage band above the prompt",
+  "types": "./types/index.d.ts"
+}

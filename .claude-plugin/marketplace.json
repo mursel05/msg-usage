@@ -1,0 +1,5 @@
+{
+  "name": "msg-usage",
+  "owner": { "name": "Mursal Haxverdiyev" },
+  "plugins": [{ "name": "msg-usage", "source": "./" }]
+}
