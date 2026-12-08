@@ -29,8 +29,6 @@ claude plugin install msg-usage --marketplace mursel05/msg-usage
 
 In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins, Add marketplace with `mursel05/msg-usage`, then Add plugin.
 
-The repository is private: the install works only for GitHub accounts with read access, on a machine that already has a git credential for github.com (an SSH key, or `gh auth login` then `gh auth setup-git`).
-
 ## Develop
 
 Run `claude --plugin-dir <path-to-this-folder>`, or name the folder in `CLAUDE_CODE_PLUGIN_DIRS` in the `env` block of `~/.claude/settings.json`. Check it with `claude plugin validate .` and `claude plugin test .`.
